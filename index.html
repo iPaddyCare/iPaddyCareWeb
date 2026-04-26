@@ -44,23 +44,23 @@
           <div class="card-grid">
             <article class="card reveal">
               <div class="card-icon" aria-hidden="true">◎</div>
-              <h3>Seed Quality Detection</h3>
-              <p>Automated visual inspection using a YOLO-based pipeline to classify seed viability and reduce nursery losses.</p>
+              <h3>AI-Powered Seed Quality Detection and Sorting</h3>
+              <p>YOLO-based real-time seed classification with ESP32-assisted sorting to separate target seeds from wild or off-type seeds.</p>
             </article>
             <article class="card reveal">
               <div class="card-icon" aria-hidden="true">≋</div>
-              <h3>Moisture Detection</h3>
-              <p>IoT-based moisture monitoring with ESP32-class devices to support irrigation and field moisture awareness.</p>
+              <h3>Portable Smart Seed Moisture Detection and Advisory</h3>
+              <p>ESP32-based seed moisture analysis using multi-sensor inputs, integrated with the mobile app for weather-aware drying advisory.</p>
             </article>
             <article class="card reveal">
               <div class="card-icon" aria-hidden="true">▤</div>
-              <h3>Soil Testing &amp; Recommendation</h3>
-              <p>Machine learning models interpret soil indicators and suggest amendments tailored to paddy nutrient needs.</p>
+              <h3>AI-Powered Soil Testing and Smart Recommendation</h3>
+              <p>IoT soil sensing integrated with the mobile app for AI-based rice variety recommendation and yield prediction.</p>
             </article>
             <article class="card reveal">
               <div class="card-icon" aria-hidden="true">✦</div>
-              <h3>Pest &amp; Disease Detection</h3>
-              <p>CNN-based image analysis to flag common paddy pests and diseases from leaf and canopy imagery.</p>
+              <h3>AI-Powered Pest and Disease Detection</h3>
+              <p>On-device CNN inference in the mobile app identifies paddy pests and diseases offline, then provides treatment guidance via the integrated RAG module.</p>
             </article>
           </div>
         </div>
@@ -71,16 +71,16 @@
         <div class="container">
           <h2 class="section-title reveal">System overview</h2>
           <p class="section-sub reveal">
-            The toolkit is designed as a modular architecture: edge devices capture environmental and image data;
-            on-device or server-side models produce predictions; and a mobile-friendly interface presents guidance
-            to farmers and extension officers.
+            This is a student research project where the team developed three portable IoT components and one
+            integrated mobile application for seed quality detection, seed moisture advisory, soil recommendations,
+            and pest or disease identification.
           </p>
           <div class="overview-box reveal">
             <ul>
-              <li>Data acquisition: cameras and soil or moisture sensors in the field.</li>
-              <li>Processing: optimized models (e.g. TFLite) for low-latency inference where connectivity is limited.</li>
-              <li>Presentation: dashboards and mobile views for recommendations and alerts.</li>
-              <li>Goal: improve yield stability, input efficiency, and decision speed for Sri Lankan paddy ecosystems.</li>
+              <li>IoT layer: portable seed quality, seed moisture, and soil testing devices capture field data.</li>
+              <li>Connectivity: each device sends measurements to the mobile app through Bluetooth Low Energy (BLE).</li>
+              <li>In-app AI: moisture and soil recommendations plus pest or disease detection are delivered inside the same app.</li>
+              <li>Outcome: faster decisions, better seed handling, and improved productivity for Sri Lankan paddy farming.</li>
             </ul>
           </div>
         </div>
