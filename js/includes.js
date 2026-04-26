@@ -62,6 +62,7 @@
     '<nav class="footer-links" aria-label="Footer">' +
     '<a href="domain.html">Research</a>' +
     '<a href="documents.html">Documents</a>' +
+    '<a href="https://ipaddycare.vercel.app/" target="_blank" rel="noopener noreferrer">Landing Page</a>' +
     '<a href="contact.html">Contact</a>' +
     "</nav>" +
     "</div>";
