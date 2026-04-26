@@ -25,58 +25,122 @@
           <article class="domain-block reveal">
             <h2>Literature survey</h2>
             <p>
-              Recent work shows strong progress in vision-based crop monitoring and IoT-driven precision agriculture globally.
-              However, many systems target broad-acre or greenhouse crops, with limited validation under tropical paddy
-              conditions, variable monsoon patterns, and resource-constrained smallholder settings typical in Sri Lanka.
+              Modern agriculture has increasingly adopted technologies such as IoT, machine learning, and computer vision
+              to improve productivity and decision-making. Existing studies show that IoT-based soil monitoring systems can
+              provide real-time environmental data, while machine learning models are widely used for crop disease detection
+              and yield prediction. Computer vision techniques such as YOLO and CNNs have demonstrated high accuracy in
+              agricultural image classification tasks.
+            </p>
+            <p>
+              However, most existing systems focus on isolated problems such as soil monitoring, pest detection, or yield
+              prediction. Few systems provide an integrated solution combining multiple agricultural aspects into a unified
+              platform. Many solutions also depend on laboratory infrastructure or stable internet connectivity, limiting
+              usability in rural farming environments.
             </p>
           </article>
 
           <article class="domain-block reveal">
             <h2>Research gap</h2>
-            <p>
-              There is a gap in integrated, low-cost toolkits that combine seed screening, soil intelligence, moisture cues,
-              and pest or disease alerts specifically for paddy, using models and hardware that remain practical for
-              local deployment and maintenance.
-            </p>
+            <ul>
+              <li>Existing solutions are fragmented and task-specific, addressing only one agricultural problem at a time.</li>
+              <li>Many systems require laboratory-based testing, which is time-consuming and not accessible to all farmers.</li>
+              <li>Most AI-based agricultural tools depend on cloud computing and stable internet, which is unreliable in rural Sri Lanka.</li>
+              <li>There is a lack of real-time, mobile-based integrated platforms combining seed, soil, moisture, and pest analysis.</li>
+              <li>Limited systems provide actionable decision support and advisory systems tailored for farmers.</li>
+            </ul>
           </article>
 
           <article class="domain-block reveal">
             <h2>Research problem</h2>
             <p>
-              How can an AI and IoT-integrated toolkit improve decision quality across key paddy farming stages—while
-              remaining accurate, interpretable, and feasible for adoption in Sri Lankan smallholder contexts?
+              Sri Lankan paddy farmers face significant challenges due to the lack of an integrated and real-time
+              agricultural decision-support system. Current farming practices rely heavily on manual inspection and
+              laboratory-based testing, which leads to delays, increased costs, and inaccurate decision-making.
+            </p>
+            <p>
+              There is a critical need for a low-cost, portable, and intelligent system that can provide real-time analysis
+              of seed quality, soil conditions, moisture levels, and pest or disease detection while offering actionable
+              recommendations to improve crop productivity.
             </p>
           </article>
 
           <article class="domain-block reveal">
             <h2>Research objectives</h2>
+            <p>
+              <strong>Main objective:</strong> To develop an AI-integrated smart agriculture platform that optimizes paddy
+              farming in Sri Lanka through real-time monitoring, intelligent analysis, and decision support using IoT and
+              machine learning technologies.
+            </p>
             <ul>
-              <li>Design and evaluate vision pipelines for seed and pest or disease detection relevant to local cultivars.</li>
-              <li>Integrate soil and moisture sensing with recommendation logic grounded in agronomic best practices.</li>
-              <li>Prototype an end-to-end workflow from data capture to farmer-facing guidance with acceptable latency.</li>
-              <li>Assess usability and technical performance as a research prototype toward future field trials.</li>
+              <li>Develop an AI-based seed quality detection and sorting system using computer vision (YOLO).</li>
+              <li>Design a portable IoT-based seed moisture detection system using multi-sensor data and machine learning.</li>
+              <li>Implement an AI-based soil testing and crop recommendation system for yield prediction.</li>
+              <li>Develop an on-device pest and disease detection system using deep learning (TensorFlow Lite).</li>
+              <li>Integrate all systems into a unified mobile application for real-time decision support.</li>
             </ul>
           </article>
 
           <article class="domain-block reveal">
             <h2>Methodology</h2>
-            <p>
-              The project follows an iterative engineering research method: requirements and domain modeling, dataset
-              collection or curation, model design and compression for edge or mobile use, embedded firmware for sensors,
-              application prototyping, and structured evaluation against defined metrics (accuracy, response time, power use).
-            </p>
+            <ol>
+              <li>
+                <strong>Data collection:</strong> Sensor data (temperature, humidity, soil parameters, weight, capacitive
+                readings), seed and leaf image data, and environmental data from weather APIs.
+              </li>
+              <li>
+                <strong>Data processing:</strong> Preprocessing of sensor signals, image preprocessing for ML models, and
+                feature extraction with normalization.
+              </li>
+              <li>
+                <strong>Model development:</strong> YOLO for seed classification, Random Forest or Regression models for
+                soil and moisture prediction, and CNN (EfficientNetB0) for pest and disease detection.
+              </li>
+              <li>
+                <strong>System integration:</strong> ESP32-based IoT communication, BLE and serial communication for data
+                transfer, and mobile application integration as the central platform.
+              </li>
+              <li>
+                <strong>Decision support:</strong> Moisture prediction and drying advisory, soil-based crop recommendation,
+                and pest treatment suggestions using a RAG-based support approach.
+              </li>
+            </ol>
           </article>
 
           <article class="domain-block reveal">
             <h2>Technologies used</h2>
-            <p>Representative tools and frameworks employed across the system:</p>
+            <p><strong>Hardware</strong></p>
             <div class="tech-tags">
-              <span class="tech-tag">YOLOv8</span>
+              <span class="tech-tag">ESP32 Microcontroller</span>
+              <span class="tech-tag">SHT31 Sensor</span>
+              <span class="tech-tag">DS18B20 Sensor</span>
+              <span class="tech-tag">Load Cell</span>
+              <span class="tech-tag">Capacitive Moisture Sensor</span>
+              <span class="tech-tag">RS485 NPK/pH/EC Sensor</span>
+              <span class="tech-tag">USB Camera</span>
+            </div>
+            <p><strong>Software and AI Models</strong></p>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">Ultralytics YOLOv8</span>
               <span class="tech-tag">TensorFlow Lite</span>
+              <span class="tech-tag">Scikit-learn</span>
               <span class="tech-tag">OpenCV</span>
-              <span class="tech-tag">Streamlit</span>
-              <span class="tech-tag">ESP32</span>
+            </div>
+            <p><strong>Mobile and Backend</strong></p>
+            <div class="tech-tags">
               <span class="tech-tag">React Native</span>
+              <span class="tech-tag">BLE</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">Weather API</span>
+              <span class="tech-tag">JSON</span>
+            </div>
+            <p><strong>Development Tools</strong></p>
+            <div class="tech-tags">
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">Arduino IDE</span>
+              <span class="tech-tag">ESP32 Firmware Tools</span>
+              <span class="tech-tag">Jupyter Notebook</span>
             </div>
           </article>
         </div>

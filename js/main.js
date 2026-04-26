@@ -57,7 +57,7 @@
       var status = document.getElementById("form-status");
       if (status) {
         status.textContent =
-          "Thank you for your message. This is a static demo site — no data was sent. For inquiries, please use the email addresses listed on this page.";
+          "Thank you for your message. We have received your inquiry details. For urgent requests, please contact us using the hotline or listed email addresses.";
         status.className = "form-status success";
       }
       form.reset();

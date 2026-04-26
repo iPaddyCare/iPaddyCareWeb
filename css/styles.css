@@ -716,11 +716,52 @@ a:hover {
   gap: 0.5rem;
 }
 
+.checklist-actions {
+  display: grid;
+  gap: 0.65rem;
+  min-width: min(100%, 360px);
+}
+
+.checklist-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.checklist-line span {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+@media (max-width: 640px) {
+  .checklist-line {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
 /* ----- Team cards ----- */
 .team-grid {
   display: grid;
   gap: 1.25rem;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.team-grid-four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 1024px) {
+  .team-grid-four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .team-grid-four {
+    grid-template-columns: 1fr;
+  }
 }
 
 .team-card {
