@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="iPaddyCare – AI and IoT-based smart toolkit for paddy farming optimization in Sri Lanka. SLIIT research project."
+    />
+    <title>Home | iPaddyCare – Smart Agriculture Solution</title>
+    <link rel="icon" href="images/ipaddycare-icon.png" type="image/png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header id="site-header"></header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <h1>iPaddyCare – Smart Agriculture Solution</h1>
+          <p class="lead">AI and IoT-based system for optimizing paddy farming in Sri Lanka</p>
+          <p class="hero-intro">
+            iPaddyCare is a final-year research initiative that combines computer vision, embedded sensing,
+            and machine learning to support smallholder paddy farmers with timely, data-driven decisions—from
+            seed quality to pest management—aligned with local agronomic practices.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="domain.html">Explore research</a>
+            <a class="btn btn-outline" href="milestones.html">View milestones</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Core capabilities</h2>
+          <p class="section-sub reveal">
+            Four integrated modules address critical stages of the paddy cultivation cycle using lightweight,
+            deployable technologies suitable for field use.
+          </p>
+          <div class="card-grid">
+            <article class="card reveal">
+              <div class="card-icon" aria-hidden="true">◎</div>
+              <h3>Seed Quality Detection</h3>
+              <p>Automated visual inspection using a YOLO-based pipeline to classify seed viability and reduce nursery losses.</p>
+            </article>
+            <article class="card reveal">
+              <div class="card-icon" aria-hidden="true">≋</div>
+              <h3>Moisture Detection</h3>
+              <p>IoT-based moisture monitoring with ESP32-class devices to support irrigation and field moisture awareness.</p>
+            </article>
+            <article class="card reveal">
+              <div class="card-icon" aria-hidden="true">▤</div>
+              <h3>Soil Testing &amp; Recommendation</h3>
+              <p>Machine learning models interpret soil indicators and suggest amendments tailored to paddy nutrient needs.</p>
+            </article>
+            <article class="card reveal">
+              <div class="card-icon" aria-hidden="true">✦</div>
+              <h3>Pest &amp; Disease Detection</h3>
+              <p>CNN-based image analysis to flag common paddy pests and diseases from leaf and canopy imagery.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- System overview -->
+      <section class="section" style="background: linear-gradient(180deg, transparent, var(--color-primary-soft))">
+        <div class="container">
+          <h2 class="section-title reveal">System overview</h2>
+          <p class="section-sub reveal">
+            The toolkit is designed as a modular architecture: edge devices capture environmental and image data;
+            on-device or server-side models produce predictions; and a mobile-friendly interface presents guidance
+            to farmers and extension officers.
+          </p>
+          <div class="overview-box reveal">
+            <ul>
+              <li>Data acquisition: cameras and soil or moisture sensors in the field.</li>
+              <li>Processing: optimized models (e.g. TFLite) for low-latency inference where connectivity is limited.</li>
+              <li>Presentation: dashboards and mobile views for recommendations and alerts.</li>
+              <li>Goal: improve yield stability, input efficiency, and decision speed for Sri Lankan paddy ecosystems.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team teaser -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Research team</h2>
+          <p class="section-sub reveal">
+            Multidisciplinary team under the Sri Lanka Institute of Information Technology (SLIIT), Faculty of Computing.
+          </p>
+          <div class="team-strip reveal">
+            <span class="team-chip">Kularathna P.K.K.S</span>
+            <span class="team-chip">Atigala A.V.D.S.K</span>
+            <span class="team-chip">Jayasekara B.M.K.M.P</span>
+            <span class="team-chip">Ahamed M.S.A</span>
+          </div>
+          <p style="margin-top: 1.25rem">
+            <a class="btn btn-outline" href="about.html">Meet the team</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <script src="js/includes.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

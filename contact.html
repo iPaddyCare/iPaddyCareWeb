@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact the iPaddyCare research team." />
+    <title>Contact Us | iPaddyCare</title>
+    <link rel="icon" href="images/ipaddycare-icon.png" type="image/png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="contact">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header id="site-header"></header>
+
+    <main id="main">
+      <header class="page-hero">
+        <div class="container">
+          <h1>Contact us</h1>
+          <p>Reach the team for academic or collaboration inquiries. The form is front-end only (no server).</p>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-panel reveal">
+            <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem">Send a message</h2>
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required placeholder="Your full name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="How can we help?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit</button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="contact-panel reveal">
+            <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 0.5rem">Email directory</h2>
+            <p class="section-sub" style="margin-bottom: 0">Replace placeholders with your official SLIIT addresses.</p>
+            <h3 style="margin: 1rem 0 0.35rem; color: var(--color-primary)">Phone contacts</h3>
+            <ul class="email-list" style="margin-top: 0">
+              <li><strong>General hotline:</strong> +94 71 000 0000</li>
+              <li><strong>Project coordinator:</strong> +94 77 000 0000</li>
+            </ul>
+            <ul class="email-list">
+              <li><strong>General:</strong> <a href="mailto:ipaddycare@example.sliit.lk">ipaddycare@example.sliit.lk</a></li>
+              <li><strong>Kularathna P.K.K.S:</strong> <a href="mailto:it22596352@my.sliit.lk">it22596352@my.sliit.lk</a></li>
+              <li><strong>Atigala A.V.D.S.K:</strong> <a href="mailto:it22589972@my.sliit.lk">it22589972@my.sliit.lk</a></li>
+              <li><strong>Jayasekara B.M.K.M.P:</strong> <a href="mailto:it22574022@my.sliit.lk">it22574022@my.sliit.lk</a></li>
+              <li><strong>Ahamed M.S.A:</strong> <a href="mailto:it20012892@my.sliit.lk">it20012892@my.sliit.lk</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <script src="js/includes.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
