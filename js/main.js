@@ -4,6 +4,10 @@
 (function () {
   "use strict";
 
+  var EMAILJS_PUBLIC_KEY = "pOcncUx-bEVQpifAl";
+  var EMAILJS_TEMPLATE_ID = "template_mknc4bs";
+  var EMAILJS_SERVICE_ID = "service_82m2txf";
+
   function setupNavToggle() {
     var toggle = document.getElementById("nav-toggle");
     var menu = document.getElementById("primary-nav");
@@ -52,15 +56,47 @@
     var form = document.getElementById("contact-form");
     if (!form) return;
 
+    var status = document.getElementById("form-status");
+
+    if (window.emailjs) {
+      window.emailjs.init({
+        publicKey: EMAILJS_PUBLIC_KEY,
+      });
+    }
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      var status = document.getElementById("form-status");
+      if (!window.emailjs) {
+        if (status) {
+          status.textContent = "EmailJS library is not loaded. Please refresh and try again.";
+          status.className = "form-status success";
+        }
+        return;
+      }
+
       if (status) {
-        status.textContent =
-          "Thank you for your message. We have received your inquiry details. For urgent requests, please contact us using the hotline or listed email addresses.";
+        status.textContent = "Submitting your message...";
         status.className = "form-status success";
       }
-      form.reset();
+
+      window.emailjs
+        .sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, form)
+        .then(function () {
+          if (status) {
+            status.textContent = "Message sent successfully. Thank you for contacting iPaddyCare.";
+            status.className = "form-status success";
+          }
+          form.reset();
+        })
+        .catch(function (error) {
+          console.error("EmailJS error:", error);
+          if (status) {
+            status.textContent =
+              "Unable to send message. " +
+              (error && error.text ? error.text : "Please check EmailJS template fields and try again.");
+            status.className = "form-status success";
+          }
+        });
     });
   }
 
